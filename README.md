@@ -19,11 +19,15 @@ The goal is to create a clean, intuitive financial dashboard experience with reu
 - ⚙️ Settings UI
 - 🧭 Clean sidebar navigation
   
-<img width="553" height="277" alt="Screenshot 2025-11-20 150159" src="https://github.com/user-attachments/assets/5e294f92-09d9-44b6-884c-e390606897f9" />
-<img width="566" height="278" alt="readme" src="https://github.com/user-attachments/assets/9e4a9494-d14b-450d-b77d-ed87c82da55f" />
-<img width="530" height="267" alt="Screenshot 2025-11-20 150335" src="https://github.com/user-attachments/assets/4cadf7a5-2b00-462d-871f-04a77176b0d7" />
-<img width="383" height="197" alt="Screenshot 2025-11-20 150313" src="https://github.com/user-attachments/assets/74e55c3e-0e3b-4c33-ae91-9628e811f9fd" />
-<img width="535" height="264" alt="Screenshot 2025-11-20 150253" src="https://github.com/user-attachments/assets/714aff1f-42ba-426a-b382-5c566ed75e1f" />
+
+
+<img width="443" height="340" alt="image" src="https://github.com/user-attachments/assets/9edd184a-58b9-4b49-b117-e06f3b0498f9" />
+
+<img width="508" height="296" alt="image" src="https://github.com/user-attachments/assets/67920462-4a46-4146-a44f-f68c2b042619" />
+<img width="436" height="338" alt="image" src="https://github.com/user-attachments/assets/2458d3c9-32e3-4a2f-9f75-430e08d463df" />
+<img width="412" height="344" alt="image" src="https://github.com/user-attachments/assets/2e4f2470-2ba5-4f87-8e02-c55867676535" />
+
+
 
 
 
